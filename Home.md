@@ -1,2 +1,3 @@
 # PlanetGenerator
 
+Settings
