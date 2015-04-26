@@ -7,6 +7,15 @@ Creating an object of this type, always followed by an **initOgre** (see Main.cp
 * _**seaFraction**_: real value indicating the percentage of water in the planet (value between 0.0 and 1.0)
 * _**iters**_: interger value indicating the number of vertexes composing the sphere
 
+**void PSphere::attachMesh(Ogre::SceneNode *node, Ogre::SceneManager *scene, const std::string &objectName, Ogre::Real x, Ogre::Real y, Ogre::Real z)**
+* _**node**_: SceneNode object to which the planet is attached in the scene
+* _**scene**_: SceneManager object of the main scene
+* _**objectName**_: name of the .mesh object to attach to the planet. (the object has to be in a folder pointed in the resource.cfg file, and then declared in the initOgre.start() function)
+* _**x, y, z**_: integer values representing the coordinates in where the object has to be attached
+
+This function permits to import 3D models from outside, and attach those to the planet. Such object have to be in the format .mesh, and contained in the folder indicated in the resource.cfg file (e.g. FileSystem=media/models). The single object has also to be declared in Ogre, with the function declareResource(), of the ResourceGroupManager class. If this object contains materials, it's suggested to put those in another folder, and just as with the .mesh file, write the folder in the resource.cfg file and declare materials in initialization phase (with the Ogre's function declareResource)
+
+
 ## class initOgre
 This class contains functions that permit to initialize Ogre, resources and everything that has to come before visualizing the planet.
 
