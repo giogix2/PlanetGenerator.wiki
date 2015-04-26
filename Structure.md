@@ -7,5 +7,15 @@ Creating an object of this type, always followed by an **initOgre** (see Main.cp
 * _**seaFraction**_: real value indicating the percentage of water in the planet (value between 0.0 and 1.0)
 * _**iters**_: interger value indicating the number of vertexes composing the sphere
 
+## class initOgre
+This class contains functions that permit to initialize Ogre, resources and everything that has to come before visualizing the planet.
+
+**int initOgre::start()**
+This function does the following:
+* Analyze the resource.cfg file (containing the paths of the resources like meshes, materials, textures etc.)
+* Set the LOG file (Generator.LOG)
+* Set the render system (e.g. Direct3D9)
+* It creates an Ogre root
+* It Creates the scene and the window
 
 ### Main functions
