@@ -21,7 +21,8 @@ This function does the following:
 
 **void initOgre::setSceneAndRun(PSphere *planet)**
 
-This function shows the planet in the window and make it turns.
 * _**planet**_: PSphere object of the planet previously created
+This function shows the planet in the window and make it turns. It sets the camera and the light's position.
+In this function is possible to attach objects to the sphere.
 
 
