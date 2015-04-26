@@ -11,6 +11,7 @@ Creating an object of this type, always followed by an **initOgre** (see Main.cp
 This class contains functions that permit to initialize Ogre, resources and everything that has to come before visualizing the planet.
 
 **int initOgre::start()**
+
 This function does the following:
 * Analyze the resource.cfg file (containing the paths of the resources like meshes, materials, textures etc.)
 * Set the LOG file (Generator.LOG)
@@ -19,6 +20,7 @@ This function does the following:
 * It Creates the scene and the window
 
 **void initOgre::setSceneAndRun(PSphere *planet)**
+
 This function shows the planet in the window and make it turns.
 * _**planet**_: PSphere object of the planet previously created
 
