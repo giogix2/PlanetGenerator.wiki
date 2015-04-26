@@ -25,4 +25,3 @@ This function shows the planet in the window and make it turns.
 * _**planet**_: PSphere object of the planet previously created
 
 
-### Main functions
