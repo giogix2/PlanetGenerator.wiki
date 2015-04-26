@@ -18,4 +18,9 @@ This function does the following:
 * It creates an Ogre root
 * It Creates the scene and the window
 
+**void initOgre::setSceneAndRun(PSphere *planet)**
+This function shows the planet in the window and make it turns.
+* _**planet**_: PSphere object of the planet previously created
+
+
 ### Main functions
