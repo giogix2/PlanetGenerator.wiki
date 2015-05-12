@@ -2,7 +2,7 @@
 ## class PHphere
 This is the class containing all the information about the planet. It contains also the main functions to interact with it.
 
-Creating an object of this type, always followed by an **initOgre** (see Main.cpp), permits to create the planet. The parameter accepted are the diameter of the planet, percentage of water (value between 0.0 and 1.0) and the number of vertexes that compose the planet (that permit do decide the quality of details).
+Creating an object of this type, always followed by an **initOgre** (see Main.cpp), permits to create the planet. The parameter accepted are the number of vertexes that compose the planet (that permit do decide the quality of details) and a ResourceParameter object, which contains all the information regarding the planet.
 
 **void PSphere::create(Ogre::Real diameter, Ogre::Real seaFraction, Ogre::uint32 iters)**
 * _**diameter**_: real value indicating the diameter
